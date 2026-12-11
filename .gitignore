@@ -1,0 +1,40 @@
+
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+
+.env
+.env.*
+!.env.example
+
+.keystore/
+*.pem
+*.key
+
+.DS_Store
+Thumbs.db
+
+# Generated verification file
+bdt-standard-input.json
+
+# Secrets and wallet files
+.env
+.env.*
+!.env.example
+*.keystore
+
+# Local AI assistant configuration
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
+
+# Hardhat generated files
+artifacts/
+cache/
+node_modules/
+
+# Verification export
+bdt-standard-input.json
